@@ -407,6 +407,7 @@ LOAD_TRA ~%MOD_FOLDER%/tra/%s~
 END
 
 ACTION_IF FILE_EXISTS_IN_GAME ~X3Emi.cre~ THEN BEGIN
+LOAD_TRA ~SkitiaNPCs/Tra/English/Setup.tra~
 COPY ~SkitiaNPCs/cre/X3EmiM.cre~ ~override/X3Emi.cre~
   SAY NAME1 @522
   SAY NAME2 @522
